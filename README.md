@@ -1,5 +1,7 @@
 # Codex Model Tray
 
+[![Release](https://img.shields.io/github/v/release/ngojclee/codex-model-tray?style=flat-square&color=2563eb)](https://github.com/ngojclee/codex-model-tray/releases) [![License](https://img.shields.io/badge/license-MIT-10a37f?style=flat-square)](./LICENSE) [![Platform](https://img.shields.io/badge/platform-Windows-0078d4?style=flat-square)](#quick-start)
+
 Codex Model Tray is a Windows tray app for switching Codex Desktop / Codex CLI model and provider state without hand-editing multiple Codex files.
 
 It also includes a tray toggle for `Start With Windows`, so you do not need to copy the app into the Startup folder manually.
@@ -86,3 +88,7 @@ This repo ignores:
 - local Codex workspace state under `.omc/` and `.omx/`
 
 That keeps normal git pushes from accidentally including live secrets or local runtime state.
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
